@@ -6,13 +6,30 @@ document.addEventListener('DOMContentLoaded', () => {
   /* ── Artwork Data ── */
   const artworks = [
     {
+      id: 19,
+      title: 'Sacred Harmony — Madhubani Fish',
+      medium: 'Ink & colored pen on paper',
+      category: 'colored',
+      description: 'A traditional Madhubani folk art illustration depicting two stylized fish swimming in circular harmony, framed with ornate geometric borders and lotus corner motifs.',
+      image: 'assets/madhubani-fish.jpg',
+      recent: true,
+    },
+    {
+      id: 20,
+      title: 'Nothing Happened (Zoro)',
+      medium: 'Ink on paper',
+      category: 'sketch',
+      description: 'A dramatic ink illustration of Roronoa Zoro from One Piece in his legendary "Nothing Happened" moment — intense crosshatching, bold ink splatters, and unyielding determination.',
+      image: 'assets/zoro-ink.jpg',
+      recent: true,
+    },
+    {
       id: 1,
       title: 'Family Bonds',
       medium: 'Pencil on paper',
       category: 'portrait',
       description: 'A deeply detailed pencil portrait of a family — parents holding their young children with love and pride. Every fold of fabric, every strand of hair rendered in rich graphite tones with a dreamy bokeh background.',
       image: 'assets/family-portrait.jpg',
-      recent: true,
     },
     {
       id: 7,
